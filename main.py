@@ -1,42 +1,44 @@
-print("MESA RPG\n")
+from typing import Counter
+print('mesa rpg TESTE')
 
+Counter = 1
+def jogo():
+  nome_jogo = input('Digite o nome do Jogo: ')
+  return nome_jogo
 
-def mestre(nome):
-    mestre = input(f"Digite o nome do mestre jogo {nome}: ")
-    print(f"O mestre do jogo é: {mestre}")
-    return mestre
+def mestre():
+  nome_mestre = input('Digite o nome do Mestre')
+  return nome_mestre
 
-''' def jogador(nome):
-    jogador = input(f"Digite o nome do jogador do jogo {nome}: ")
-    print(f"O jogador do jogo é: {jogador}")
-    return jogador
-'''
+def jogador():
+  nome_jogador = input('Digite o nome do Jogador: ')
+  return nome_jogador
+
+def mais_jogador():
+  while True:
+    mais_jogador1 = input('Adcionar mais Jogador? (0 yes or 1 no): ').strip()
+
+    if  mais_jogador1 == '0':
+      jogadores = input('Digite o nome do Jogador:')
+      gamer = [].append(jogadores)
+      print(jogadores)
+
+    elif mais_jogador1 == '1':
+      break
+    else:
+      print('Digite uma opção válida')
+      continue
+  return jogadores
+
 def main():
-    nome = input("Digite o nome do jogo: ")
-    mestre(nome)
-    jogador(nome)
-    
-def lista_jogadores():
-    jogadores = []
-    while True:
-        jogador = input("Digite o nome do jogador (ou 'sair'.upper() para encerrar): ")
-        if jogador.lower() == 'sair':
-            break
-        jogadores.append(jogador)
-    print("Lista de jogadores:", jogadores)
-    return jogadores
-
-def main():
-    nome = input("Digite o nome do jogo: ")
-    print(f"O nome do jogo é: {nome}")
-    mestre(nome)
-    lista_jogadores()
-    print('Seja bem-vindos(as) ao jogo!')
-    return mestre,lista_jogadores
+    print(jogo())
+    mestre()
+    jogador()
+    mais_jogador()
 
 
-if __name__ == "__main__":
-    main()
-    
+if __name__ == '__main__':
+  main()
+
 
 
