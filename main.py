@@ -1,7 +1,6 @@
 from typing import Counter
 print('mesa rpg TESTE')
 
-Counter = 1
 def jogo():
   nome_jogo = input('Digite o nome do Jogo: ')
   return nome_jogo
